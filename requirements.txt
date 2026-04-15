@@ -1,0 +1,16 @@
+typer
+sqlalchemy
+requests
+python-dotenv
+MLB-StatsAPI
+tabulate
+fastapi
+uvicorn
+jinja2
+rich
+python-multipart
+click
+discord.py
+tzdata
+pystray
+Pillow
